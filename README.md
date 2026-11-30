@@ -1,4 +1,24 @@
-# Homebrew-Tap für Mediathek Plus
+# Homebrew-Tap von 7hdmm9pp2w-code
+
+```bash
+brew tap 7hdmm9pp2w-code/tap
+brew trust 7hdmm9pp2w-code/tap
+```
+
+`brew trust` ist nötig, weil Homebrew Pakete aus fremden Taps erst nach Bestätigung lädt.
+
+## Fensterbank
+
+Finder-Fenster samt Tabs über einen Knopf in der Finder-Symbolleiste sichern und mit einem Klick wiederherstellen.
+
+```bash
+brew install --cask fensterbank
+open -a Fensterbank
+```
+
+Danach im Fenster von Fensterbank den Finder-Knopf einschalten. Mehr: https://github.com/7hdmm9pp2w-code/fensterbank
+
+## Mediathek Plus
 
 Filme und Serien aus ARD, ZDF, ARTE, 3sat & Co. entdecken, laden und teilen – kostenlos, ohne Konto, ohne Werbung. Hier: die Mac-Version über Homebrew.
 
