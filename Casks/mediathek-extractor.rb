@@ -2,8 +2,8 @@
 # Installation: brew tap 7hdmm9pp2w-code/tap && brew trust 7hdmm9pp2w-code/tap && brew install --cask mediathek-extractor
 # Version und Prüfsumme setzt scripts/update-cask.sh nach jedem Release.
 cask "mediathek-extractor" do
-  version "4.2.7"
-  sha256 "8204549296a63d0818b34d4f84fbc38e840d76a728f0aca586f69a928b482a21"
+  version "4.2.8"
+  sha256 "f21b46ba44a6fc0e413c7d307399aac3ecf1a28115448253f401b7c665ea02d5"
 
   url "https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/download/v#{version}/Mediathek-Plus-#{version}-macOS.dmg"
   name "Mediathek Plus"
