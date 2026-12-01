@@ -2,8 +2,8 @@
 # Installation: brew tap 7hdmm9pp2w-code/tap && brew trust 7hdmm9pp2w-code/tap && brew install --cask fensterbank
 # Version und Prüfsumme kommen aus Fensterbank-<Version>.zip.sha256 des Releases.
 cask "fensterbank" do
-  version "0.1.2"
-  sha256 "8af3ba57e3d97b13f50d3c41fffb2cd7ed44047f945328aae5cdf54b81601a3c"
+  version "0.1.3"
+  sha256 "9b1b9220f0b588d0b7ad4ed3b98656a3408f2df9cac27344e9e34e0eda2fc152"
 
   url "https://github.com/7hdmm9pp2w-code/fensterbank/releases/download/v#{version}/Fensterbank-#{version}.zip"
   name "Fensterbank"
