@@ -1,11 +1,15 @@
 # Homebrew-Cask für den eigenen Tap 7hdmm9pp2w-code/homebrew-tap (Repo „homebrew-tap“).
 # Installation: brew tap 7hdmm9pp2w-code/tap && brew trust 7hdmm9pp2w-code/tap && brew install --cask mediathek-extractor
-# Version und Prüfsumme setzt scripts/update-cask.sh nach jedem Release.
+# Version und Prüfsummen setzt scripts/update-cask.sh nach jedem Release.
 cask "mediathek-extractor" do
-  version "4.5.0"
-  sha256 "5037b55e981338ddca1eb8f59e37b1140ee4da2a09b4fa989a180d98b75acf1a"
+  # Je Chip ein eigenes DMG (seit 07.12.2026, vorher Universal): …-macOS.dmg bzw. …-macOS-Intel.dmg
+  arch arm: "", intel: "-Intel"
 
-  url "https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/download/v#{version}/Mediathek-Plus-#{version}-macOS.dmg"
+  version "4.5.1"
+  sha256 arm:   "0d23df8a9f4b3be2d1545c89f55980275194ec475c8276b4aa251e717d45b08e",
+         intel: "0a0dcaa885d097f6bfe3d5306b39770a27ac097dcb09f64174fa18a7a1edab56"
+
+  url "https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/download/v#{version}/Mediathek-Plus-#{version}-macOS#{arch}.dmg"
   name "Mediathek Plus"
   # Früher „Mediathek-Extractor“ – der Cask-Name bleibt, damit „brew upgrade“ weiter greift
   desc "Filme und Serien aus ARD, ZDF, ARTE, 3sat … suchen und herunterladen"
