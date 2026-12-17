@@ -5,9 +5,9 @@ cask "mediathek-extractor" do
   # Je Chip ein eigenes DMG (seit 07.12.2026, vorher Universal): …-macOS.dmg bzw. …-macOS-Intel.dmg
   arch arm: "", intel: "-Intel"
 
-  version "4.7.6"
-  sha256 arm:   "9cf2eba129a677c767098d87f71e8c7ec9399d34a154dce95d9ba3904746b72e",
-         intel: "2a154650220ca0d163d8b1ca631c9adf3568b05a3ff63b19007526e9b2443357"
+  version "4.7.7"
+  sha256 arm:   "fa81f17ad5390700ce654a2757cdb8d7488c5bfcbd51dd0d1942d6359b004819",
+         intel: "6f21517fe387e2dcca99498404c956586aef24c440ab697dc686938aa6c92156"
 
   url "https://github.com/7hdmm9pp2w-code/Mediathek-Plus/releases/download/v#{version}/Mediathek-Plus-#{version}-macOS#{arch}.dmg"
   name "Mediathek Plus"
